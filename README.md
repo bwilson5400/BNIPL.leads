@@ -1,0 +1,1 @@
+Deploy: upload files to repo root; enable GitHub Pages; open /version.txt to verify; SW cleans previous caches; buttons hardwired for iPad Safari.
